@@ -1,6 +1,6 @@
 {
   "version": "0.49",
   "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/v0.49/REDWOOD_CONTROL_Update_v0.49.zip",
-  "sha256": "ef228407605b3a657d3d73ccbe8e33cd437b3870c997a30e3c9e920ac8469a45",
-  "notes": "Исправлен голосовой ввод и отображение сроков наказаний в минутах. Версия 0.49."
+  "sha256": "8b1b49fd73a4e2f313d0f04ffa9f69cc96292a6ef23b5737c463664399ec3a88",
+  "notes": "Автоматическое обновление REDWOOD CONTROL v0.49."
 }
