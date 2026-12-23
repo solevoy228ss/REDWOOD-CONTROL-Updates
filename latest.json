@@ -1,6 +1,6 @@
 {
-  "version": "0.51",
-  "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/v0.51/REDWOOD_CONTROL_Update_v0.51.zip",
-  "sha256": "aa3d74e883c5f53b3435ede0bc58c6842074f41b6695293d53aaf5db03e4ab0e",
-  "notes": "Исправлен механизм автообновления: отдельный установщик дожидается закрытия приложения, проверяет копирование и запуск новой версии, при сбое восстанавливает предыдущую."
+  "version": "0.52",
+  "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/v0.52/REDWOOD_CONTROL_Update_v0.52.zip",
+  "sha256": "1d0609d0b970e8d387e09cbc17729cd67db705f5903287e456769f29593e60ef",
+  "notes": "Автоматическое обновление REDWOOD CONTROL v0.52."
 }
