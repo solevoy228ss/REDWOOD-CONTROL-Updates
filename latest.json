@@ -1,6 +1,6 @@
 {
   "version": "0.52",
   "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/v0.52/REDWOOD_CONTROL_Update_v0.52.zip",
-  "sha256": "1d0609d0b970e8d387e09cbc17729cd67db705f5903287e456769f29593e60ef",
-  "notes": "Обновление REDWOOD CONTROL v0.52: Ctrl+K — быстрый поиск; Esc — очистка поиска и закрытие результатов."
+  "sha256": "ca5da7a0653a1165fec8799650349e033b79ea4a0267f8ecf08bf2882440a941",
+  "notes": "Автоматическое обновление REDWOOD CONTROL v0.52."
 }
