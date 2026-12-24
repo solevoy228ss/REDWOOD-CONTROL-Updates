@@ -1,6 +1,6 @@
 {
-  "version": "0.59",
+  "version": "0.58",
   "download_url": "https://github.com/${owner}/${repo}/releases/download/v${version}/${process.env.ZIP_NAME}",
-  "sha256": "5a76cbb6c8090114d8b12c2f24b574e82abc9a58ae52a881ecb173e6fb291071",
+  "sha256": "3274f1aa9cc9fb1637636b99334b22d653d03c940312742d4595005ed4041871",
   "notes": "Автоматическое обновление REDWOOD CONTROL v${version}."
 }
