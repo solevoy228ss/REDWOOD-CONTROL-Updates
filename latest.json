@@ -1,6 +1,6 @@
 {
-  "version": "0.84",
-  "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/v0.84/REDWOOD_CONTROL_Update_v0.84.zip",
-  "sha256": "759d322e4a988d3abc9a645838bb121aebc6657cdf28da7c81de0e85cd817a00",
-  "notes": "Автоматическое обновление REDWOOD CONTROL v0.84."
+  "version": "0.85",
+  "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/v0.85/REDWOOD_CONTROL_Update_v0.85.zip",
+  "sha256": "53b54cf45939e7fdc830da9d2acd7b28ad14b8d82bf5c2d23776382f55c8e0a0",
+  "notes": "REDWOOD CONTROL v0.85: обновлённая главная страница и шрифт приложения."
 }
