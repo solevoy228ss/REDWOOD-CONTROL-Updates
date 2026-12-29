@@ -1,6 +1,6 @@
 {
-  "version": "1.05",
-  "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/test-grounds-v1.05/REDWOOD_CONTROL_Update_v1.05.zip",
-  "sha256": "b637d8495c4435f7402fdb4e926016d3e2db04e973d4c28be6eeffe32eb164cb",
-  "notes": "Тестовый канал REDWOOD CONTROL: раздел «Основания», версия 1.05."
+  "version": "1.06",
+  "download_url": "https://github.com/solevoy228ss/REDWOOD-CONTROL-Updates/releases/download/test-grounds-v1.06/REDWOOD_CONTROL_Update_v1.06.zip",
+  "sha256": "534cd71c9964572907ba4e2d3a3dc2fb07a6e6ba70c9257e109bd23ea9ef5808",
+  "notes": "Тестовый канал REDWOOD CONTROL: раздел «Основания», версия 1.06."
 }
